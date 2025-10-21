@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Foody - Organic Food Website Template</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <meta content="" name="keywords" />
+    <meta content="" name="description" />
+
+    <!-- Favicon -->
+    <link href="img/favicon.ico" rel="icon" />
+
+    <!-- Icon Font Stylesheet -->
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css"
+      rel="stylesheet"
+    />
+
+    <!-- Libraries Stylesheet -->
+
+    <!-- Customized Bootstrap 5 Stylesheet -->
+    <link href="css/bootstrap.min.css" rel="stylesheet" />
+
+    <!-- Template Stylesheet -->
+    <link href="css/style.css" rel="stylesheet" />
+  </head>
+
+  <body>
+    <!-- Navbar Start -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+      <div class="container-fluid">
+        <h1 class="fw-bold text-primary m-0">
+          F<span class="text-secondary">oo</span>dy
+        </h1>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNavDropdown"
+          aria-controls="navbarNavDropdown"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+      </div>
+
+      <div class="collapse navbar-collapse" id="navbarNavDropdown">
+        <ul class="navbar-nav ms-auto" id="menuPrincipal">
+          <li class="nav-item"><a>Home</a></li>
+          <li class="nav-item"><a>Nosotros</a></li>
+          <li class="nav-item"><a>Productos</a></li>
+
+          <li class="nav-item dropdown" id="expand">
+            <a
+              class="nav-link dropdown-toggle"
+              href="#"
+              id="navbarDropdown"
+              role="button"
+              data-bs-toggle="dropdown"
+              aria-expanded="false"
+            >
+              Información
+            </a>
+            <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+              <li><a class="dropdown-item" href="#">Blog</a></li>
+              <li><a class="dropdown-item" href="#">Características</a></li>
+              <li><a class="dropdown-item" href="#">Fincas</a></li>
+            </ul>
+          </li>
+          <li>Contáctenos</li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- Navbar End -->
+
+    <!-- Carousel Start -->
+
+    <div
+      id="carouselExampleControls"
+      class="carousel slide"
+      data-bs-ride="carousel"
+    >
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="img/carousel-1.jpg" alt="Image" class="d-block w-100" />
+          <div class="carousel-caption">
+            Organic Food Is Good <br />For Health <br />
+            <p id="productos">Productos</p>
+            <p id="servicios">Servicios</p>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <img src="img/carousel-2.jpg" alt="Image" class="d-block w-100" />
+          <div class="carousel-caption">
+            Natural Food Is<br />
+            Always Healthy <br />
+            <p id="productos">Productos</p>
+            <p id="servicios">Servicios</p>
+          </div>
+        </div>
+      </div>
+      <button
+        class="carousel-control-prev"
+        type="button"
+        data-bs-target="#carouselExampleControls"
+        data-bs-slide="prev"
+      >
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button
+        class="carousel-control-next"
+        type="button"
+        data-bs-target="#carouselExampleControls"
+        data-bs-slide="next"
+      >
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+
+    <!-- Carousel End -->
+
+    <!-- Mejores Frutas Start -->
+
+    <div class="">
+      <div class="frutas">
+        <div class="imagenDiv">
+          <img
+            class="imagenSenor"
+            src="img/about.jpg"
+            alt="Imagen no disponible"
+          />
+        </div>
+        <div class="textoFrutas">
+          <h1 class="">Mejores Frutas y Verduras Orgánicas</h1>
+          <p class="">
+            Las frutas y verduras orgánicas, libres de pesticidas y <br />
+            fertilizantes sintéticos, son una opción nutritiva y amigable con
+            el<br />
+            medio ambiente
+          </p>
+          <p>
+            <i class="fa fa-check text-primary me-3"></i>Nutrientes: Orgánicos,
+            más vitaminas y minerales.
+          </p>
+          <p>
+            <i class="fa fa-check text-primary me-3"></i>Sabor natural: Sin
+            químicos, más auténtico.
+          </p>
+          <p>
+            <i class="fa fa-check text-primary me-3"></i>Eco-amigables: Cultivo
+            orgánico, mejor para el planeta.
+          </p>
+          <a class="masInfo" href="">Más Información</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mejores Frutas End -->
+
+    <!-- Nos Caracteríz Start -->
+
+    <div class="">
+      <div class="section-header" id="nosCarac">
+        <h1 class="">Nos Caracteríza</h1>
+        <p>
+          Nuestro compromiso es ofrecer las mejores frutas y verduras orgánicas,
+          frescas y sin químicos.
+        </p>
+      </div>
+
+      <div class="caracteristicas">
+        <div class="">
+          <div class="carac-item">
+            <img class="" src="img/icon-1.png" alt="" />
+            <h4 class="">Preceso Natuaral</h4>
+            <p class="">
+              Cultivo sin el uso de químicos sintéticos, promoviendo prácticas
+              agrícolas que respetan los procesos naturales
+            </p>
+            <a class="info-carac" href="">Más Información</a>
+          </div>
+        </div>
+
+        <div class="">
+          <div class="carac-item">
+            <img class="" src="img/icon-2.png" alt="" />
+            <h4 class="">Productos Orgánicos</h4>
+            <p class="">
+              Alimentos cultivados sin químicos ni modificaciones genéticas,
+              respetando la naturaleza y la salud.
+            </p>
+            <a class="info-carac" href="">Más Información</a>
+          </div>
+        </div>
+
+        <div class="">
+          <div class="carac-item">
+            <img class="" src="img/icon-3.png" alt="" />
+            <h4 class="">Bilógicamente Seguros</h4>
+            <p class="">
+              Productos están cultivados, tratados y manipulados de manera que
+              no representen riesgos para la salud.
+            </p>
+            <a class="info-carac" href="">Más Información</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Nos Caracteríz End -->
+
+    <!-- Productos Start -->
+
+    <div class="">
+      <div class="grid-tipoproductos">
+        <div class="">
+          <div class="section-header">
+            <h1 class="">Nuestros Productos</h1>
+            <p>
+              Desde la selección de semillas hasta la cosecha, seguimos
+              estándares rigurosos para ofrecer productos de calidad.
+            </p>
+          </div>
+        </div>
+
+        <div class="tipos">
+          <ul class="tipo-productos">
+            <li class="">
+              <a class="tipo" data-bs-toggle="pill" href="#tab-1">Frutas</a>
+            </li>
+            <li class="">
+              <a class="tipo" data-bs-toggle="pill" href="#tab-2">Legumbres</a>
+            </li>
+            <li class="">
+              <a class="tipo" data-bs-toggle="pill" href="#tab-3">Tubérculos</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="lista-productos">
+        <div class="producto">
+          <div class="">
+            <div class="imagen-prod">
+              <img class="" src="img/product-1.jpg" alt="" />
+            </div>
+            <div class="info-prod">
+              <a class="" href="">Tomate</a>
+              <span class="">¢1,850.00</span>
+            </div>
+            <div class="seleccion-producto">
+              <small class="detalle">
+                <img src="img/view.jpg" alt="" width="20px" />
+                <a class="" href=""><i class=""></i>View detail</a>
+              </small>
+              <small class="carrito">
+                <img src="img/car.png" alt="" width="20px" />
+                <a class="" href=""><i class=""></i>Add to cart</a>
+              </small>
+            </div>
+          </div>
+        </div>
+        <div class="">
+          <div class="producto">
+            <div class="imagen-prod">
+              <img class="" src="img/product-2.jpg" alt="" />
+            </div>
+            <div class="info-prod">
+              <a class="" href="">Piña</a>
+              <span class="">¢1,530.00</span>
+            </div>
+            <div class="seleccion-producto">
+              <small class="detalle">
+                <img src="img/view.jpg" alt="" width="20px" />
+                <a class="" href=""><i class=""></i>View detail</a>
+              </small>
+              <small class="carrito">
+                <img src="img/car.png" alt="" width="20px" />
+                <a class="" href=""><i class=""></i>Add to cart</a>
+              </small>
+            </div>
+          </div>
+        </div>
+        <div class="">
+          <div class="producto">
+            <div class="imagen-prod">
+              <img class="" src="img/product-3.jpg" alt="" />
+            </div>
+            <div class="info-prod">
+              <a class="" href="">Chile Picante</a>
+              <span class="">¢780.00</span>
+            </div>
+            <div class="seleccion-producto">
+              <small class="detalle">
+                <img src="img/view.jpg" alt="" width="20px" />
+                <a class="" href=""><i class=""></i>View detail</a>
+              </small>
+              <small class="carrito">
+                <img src="img/car.png" alt="" width="20px" />
+                <a class="" href=""><i class=""></i>Add to cart</a>
+              </small>
+            </div>
+          </div>
+        </div>
+        <div class="producto">
+          <div class="">
+            <div class="imagen-prod">
+              <img class="" src="img/product-4.jpg" alt="" />
+            </div>
+            <div class="info-prod">
+              <a class="" href="">Fresa</a>
+              <span class="">¢2,580.00</span>
+            </div>
+            <div class="seleccion-producto">
+              <small class="detalle">
+                <img src="img/view.jpg" alt="" width="20px" />
+                <a class="" href=""><i class=""></i>View detail</a>
+              </small>
+              <small class="carrito">
+                <img src="img/car.png" alt="" width="20px" />
+                <a class="" href=""><i class=""></i>Add to cart</a>
+              </small>
+            </div>
+          </div>
+        </div>
+        <div class="" data-wow-delay="0.1s">
+          <div class="producto">
+            <div class="imagen-prod">
+              <img class="" src="img/product-5.jpg" alt="" />
+            </div>
+            <div class="info-prod">
+              <a class="" href="">Pepino</a>
+              <span class="">¢925.00</span>
+            </div>
+            <div class="seleccion-producto">
+              <small class="detalle">
+                <img src="img/view.jpg" alt="" width="20px" />
+                <a class="" href=""><i class=""></i>View detail</a>
+              </small>
+              <small class="carrito">
+                <img src="img/car.png" alt="" width="20px" />
+                <a class="" href=""><i class=""></i>Add to cart</a>
+              </small>
+            </div>
+          </div>
+        </div>
+        <div class="">
+          <div class="producto">
+            <div class="imagen-prod">
+              <img class="" src="img/product-6.jpg" alt="" />
+            </div>
+            <div class="info-prod">
+              <a class="" href="">Lechuga</a>
+              <span class="">¢525.00</span>
+            </div>
+            <div class="seleccion-producto">
+              <small class="detalle">
+                <img src="img/view.jpg" alt="" width="20px" />
+                <a class="" href=""><i class=""></i>View detail</a>
+              </small>
+              <small class="carrito">
+                <img src="img/car.png" alt="" width="20px" />
+                <a class="" href=""><i class=""></i>Add to cart</a>
+              </small>
+            </div>
+          </div>
+        </div>
+        <div class="" data-wow-delay="0.5s">
+          <div class="producto">
+            <div class="imagen-prod">
+              <img class="" src="img/product-7.jpg" alt="" />
+            </div>
+            <div class="info-prod">
+              <a class="" href="">Papa</a>
+              <span class="">¢1,200.00</span>
+            </div>
+            <div class="seleccion-producto">
+              <small class="detalle">
+                <img src="img/view.jpg" alt="" width="20px" />
+                <a class="" href=""><i class=""></i>View detail</a>
+              </small>
+              <small class="carrito">
+                <img src="img/car.png" alt="" width="20px" />
+                <a class="" href=""><i class=""></i>Add to cart</a>
+              </small>
+            </div>
+          </div>
+        </div>
+        <div class="" data-wow-delay="0.5s">
+          <div class="producto">
+            <div class="imagen-prod">
+              <img class="" src="img/product-8.jpg" alt="" />
+            </div>
+            <div class="info-prod">
+              <a class="" href="">Banano</a>
+              <span class="">¢150.00</span>
+            </div>
+            <div class="seleccion-producto">
+              <small class="detalle">
+                <img src="img/view.jpg" alt="" width="20px" />
+                <a class="" href=""><i class=""></i>View detail</a>
+              </small>
+              <small class="carrito">
+                <img src="img/car.png" alt="" width="20px" />
+                <a class="" href=""><i class=""></i>Add to cart</a>
+              </small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Productos End -->
+
+    <!-- Visita nuestras fincas Start -->
+
+    <div class="">
+      <div class="nuestras-fincas">
+        <div class="">
+          <h1 class="">Visita nuestras fincas</h1>
+          <p class="">
+            Ven y sumérgete en la experiencia única de visitar nuestras fincas
+            orgánicas, donde la naturaleza y la agricultura sostenible se unen
+            en armonía. Recorre nuestros campos verdes, respira el aire fresco y
+            conoce de cerca nuestras prácticas de cultivo respetuosas con el
+            medio ambiente. Disfruta de la frescura y el sabor auténtico de
+            nuestros productos.
+          </p>
+        </div>
+        <div class="fincas-ingresar">
+          <a class="" href="">Ingresar</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Visita nuestras fincas End -->
+
+    <!-- Nuestro Blog Start -->
+
+    <div class="nuestro-blog">
+      <div class="section-header text-center my-5">
+        <h1>Nuestro Blog</h1>
+        <p>
+          Explora la Belleza de Nuestras Fincas Orgánicas: <br />
+          Recorrido Virtual por la Agricultura Sostenible y el Sabor Fresco.
+        </p>
+      </div>
+
+      <div class="blog-gallery row g-4">
+        <div class="col-md-4">
+          <div class="item-blog card h-100">
+            <img
+              class="card-img-top img-fluid"
+              src="img/blog-1.jpg"
+              alt="Blog 1"
+            />
+            <div
+              class="card-body text-center text-dark fw-bold"
+              style="font-family: 'Times New Roman', Times, serif"
+            >
+              <a href="#" class="stretched-link"
+                >Cómo cultivar frutas y verduras orgánicas en tu propia finca</a
+              >
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="item-blog card">
+            <img
+              class="card-img-top img-fluid"
+              src="img/blog-2.jpg"
+              alt="Blog 2"
+            />
+            <div
+              class="card-body text-center text-dark fw-bold"
+              style="font-family: 'Times New Roman', Times, serif"
+            >
+              <a href="#" class="stretched-link"
+                >El cultivo de arroz sostenible implica técnicas respetuosas con
+                el medio ambiente</a
+              >
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="item-blog card">
+            <img
+              class="card-img-top img-fluid"
+              src="img/blog-3.jpg"
+              alt="Blog 3"
+            />
+            <div
+              class="card-body text-center text-dark fw-bold"
+              style="font-family: 'Times New Roman', Times, serif"
+            >
+              <a href="#" class="stretched-link"
+                >Zanahorias libres de pesticidas, cultivadas de forma natural y
+                sostenible.</a
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Nuestro Blog End -->
+
+    <!-- Footer Start -->
+
+    <div class="">
+      <div class="footer-grid">
+        <div class="footer-foody">
+          <h1 class="fw-bold text-primary mb-4">
+            F<span class="text-secondary">oo</span>dy
+          </h1>
+          <p>
+            Pionera en el cultivo sostenible, utilizando métodos orgánicos y
+            promoviendo la conservación del medio ambiente en cada paso.
+          </p>
+        </div>
+
+        <div class="footer-direccion">
+          <h4 class="">Dirección</h4>
+          <p><i class="bi bi-geo-alt-fill"></i> Villa Bonita, Alajuela, CR</p>
+          <p><i class="bi bi-telephone-fill"></i> +506 2441 6789</p>
+          <p><i class="bi bi-envelope-fill"></i> info@foody.com</p>
+        </div>
+
+        <div class="footer-accesos">
+          <h4 class="">Accesos Rápidos</h4>
+          <a class="btn btn-link" href="">Nosotros</a>
+          <a class="btn btn-link" href="">Contáctenos</a>
+          <a class="btn btn-link" href="">Servicios</a>
+          <a class="btn btn-link" href="">Terminos & Condiciones</a>
+          <a class="btn btn-link" href="">Suporte</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer End -->
+
+    <!-- JavaScript Libraries -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
